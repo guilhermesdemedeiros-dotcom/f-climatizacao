@@ -57,7 +57,7 @@
       "precos": {
         "9.000 BTUs": 300.0,
         "12.000 BTUs": 300.0,
-        "18.000 BTUs": 430.0,
+        "18.000 BTUs": 480.0,
         "24.000 BTUs": 490.0
       },
       "cobranca_por_ponto": false
