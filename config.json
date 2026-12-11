@@ -31,8 +31,8 @@
       "descricao": "Limpeza e higienização do aparelho.",
       "precos": {
         "9.000 BTUs": 140.0,
-        "12.000 BTUs": 150.0,
-        "18.000 BTUs": 190.0,
+        "12.000 BTUs": 160.0,
+        "18.000 BTUs": 220.0,
         "24.000 BTUs": 220.0
       },
       "cobranca_por_ponto": false
