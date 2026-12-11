@@ -86,6 +86,19 @@
       },
       "cobranca_por_ponto": true,
       "preco_por_ponto": 250.0
+    },
+    "Hora técnica": {
+      "ativo": true,
+      "mostrar_cliente": true,
+      "descricao": "",
+      "cobranca_por_ponto": false,
+      "preco_por_ponto": 0.0,
+      "precos": {
+        "9.000 BTUs": 0.0,
+        "12.000 BTUs": 0.0,
+        "18.000 BTUs": 0.0,
+        "24.000 BTUs": 0.0
+      }
     }
   },
   "materiais": {
