@@ -94,7 +94,7 @@
       "cobranca_por_ponto": false,
       "preco_por_ponto": 0.0,
       "precos": {
-        "9.000 BTUs": 0.0,
+        "9.000 BTUs": 40.0,
         "12.000 BTUs": 100.0,
         "18.000 BTUs": 100.0,
         "24.000 BTUs": 100.0
