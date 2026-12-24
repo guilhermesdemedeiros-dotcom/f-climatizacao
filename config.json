@@ -206,14 +206,6 @@
     }
   },
   "equipamentos": {
-    "77534eef28ba": {
-      "id": "77534eef28ba",
-      "marca": "Gree",
-      "capacidade": "12.000 BTUs",
-      "tipo": "Convencional",
-      "preco": 2300.0,
-      "ativo": false
-    },
     "ec050e51b33a": {
       "id": "ec050e51b33a",
       "marca": "Gree",
