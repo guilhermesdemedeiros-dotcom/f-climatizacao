@@ -206,14 +206,6 @@
     }
   },
   "equipamentos": {
-    "d17082b54a9a": {
-      "id": "d17082b54a9a",
-      "marca": "Midea",
-      "capacidade": "18.000 BTUs",
-      "tipo": "Convencional",
-      "preco": 3650.0,
-      "ativo": true
-    },
     "2a2aa3df381b": {
       "id": "2a2aa3df381b",
       "marca": "Tcl",
