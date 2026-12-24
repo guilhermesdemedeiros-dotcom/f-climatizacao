@@ -213,14 +213,6 @@
       "tipo": "Inverter",
       "preco": 2325.0,
       "ativo": true
-    },
-    "e779a8b4101f": {
-      "id": "e779a8b4101f",
-      "marca": "Super Split",
-      "capacidade": "12.000 BTUs",
-      "tipo": "Inverter",
-      "preco": 2350.0,
-      "ativo": true
     }
   },
   "regras": {
