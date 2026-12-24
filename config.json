@@ -206,14 +206,6 @@
     }
   },
   "equipamentos": {
-    "a1f2e7093939": {
-      "id": "a1f2e7093939",
-      "marca": "Xion com wifi",
-      "capacidade": "12.000 BTUs",
-      "tipo": "Inverter",
-      "preco": 2300.0,
-      "ativo": true
-    },
     "76314611565e": {
       "id": "76314611565e",
       "marca": "Xion",
