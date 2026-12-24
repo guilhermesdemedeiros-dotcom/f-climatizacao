@@ -221,6 +221,14 @@
       "tipo": "Convencional",
       "preco": 1863.0,
       "ativo": true
+    },
+    "e636530ff11b": {
+      "id": "e636530ff11b",
+      "marca": "Super Split",
+      "capacidade": "9.000 BTUs",
+      "tipo": "Convencional",
+      "preco": 1863.0,
+      "ativo": true
     }
   },
   "regras": {
