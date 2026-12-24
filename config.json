@@ -206,14 +206,6 @@
     }
   },
   "equipamentos": {
-    "9ce05ed987bd": {
-      "id": "9ce05ed987bd",
-      "marca": "Midea",
-      "capacidade": "9.000 BTUs",
-      "tipo": "Convencional",
-      "preco": 2050.0,
-      "ativo": true
-    },
     "1119d9c198b5": {
       "id": "1119d9c198b5",
       "marca": "Midea",
