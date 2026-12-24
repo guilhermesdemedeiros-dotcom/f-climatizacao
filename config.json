@@ -277,6 +277,14 @@
       "tipo": "Inverter",
       "preco": 2673.0,
       "ativo": true
+    },
+    "a33d37a4efec": {
+      "id": "a33d37a4efec",
+      "marca": "Midea",
+      "capacidade": "12.000 BTUs",
+      "tipo": "Convencional",
+      "preco": 2150.0,
+      "ativo": true
     }
   },
   "regras": {
