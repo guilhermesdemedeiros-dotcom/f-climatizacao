@@ -253,6 +253,14 @@
       "tipo": "Inverter",
       "preco": 2350.0,
       "ativo": true
+    },
+    "ef2e8461037c": {
+      "id": "ef2e8461037c",
+      "marca": "Luxor  pro max wifi",
+      "capacidade": "12.000 BTUs",
+      "tipo": "Inverter",
+      "preco": 2400.0,
+      "ativo": true
     }
   },
   "regras": {
