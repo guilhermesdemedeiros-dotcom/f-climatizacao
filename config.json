@@ -245,6 +245,14 @@
       "tipo": "Convencional",
       "preco": 1900.0,
       "ativo": true
+    },
+    "c47e3867063d": {
+      "id": "c47e3867063d",
+      "marca": "Luxor  pro max com wifi",
+      "capacidade": "9.000 BTUs",
+      "tipo": "Inverter",
+      "preco": 2350.0,
+      "ativo": true
     }
   },
   "regras": {
