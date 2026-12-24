@@ -269,6 +269,14 @@
       "tipo": "Inverter",
       "preco": 2150.0,
       "ativo": true
+    },
+    "2184e8f896ef": {
+      "id": "2184e8f896ef",
+      "marca": "Midea com AI wi-fi Eco Master",
+      "capacidade": "12.000 BTUs",
+      "tipo": "Inverter",
+      "preco": 2150.0,
+      "ativo": true
     }
   },
   "regras": {
