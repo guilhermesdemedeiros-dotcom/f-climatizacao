@@ -206,14 +206,6 @@
     }
   },
   "equipamentos": {
-    "c6be7d1f8c8a": {
-      "id": "c6be7d1f8c8a",
-      "marca": "Hisense",
-      "capacidade": "12.000 BTUs",
-      "tipo": "Convencional",
-      "preco": 2200.0,
-      "ativo": true
-    },
     "fb6d370dbe41": {
       "id": "fb6d370dbe41",
       "marca": "Gree",
