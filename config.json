@@ -206,14 +206,6 @@
     }
   },
   "equipamentos": {
-    "ec050e51b33a": {
-      "id": "ec050e51b33a",
-      "marca": "Gree",
-      "capacidade": "18.000 BTUs",
-      "tipo": "Inverter",
-      "preco": 3850.0,
-      "ativo": true
-    },
     "d17082b54a9a": {
       "id": "d17082b54a9a",
       "marca": "Midea",
