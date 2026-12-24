@@ -213,6 +213,14 @@
       "tipo": "Inverter",
       "preco": 2325.0,
       "ativo": true
+    },
+    "578db64c14e8": {
+      "id": "578db64c14e8",
+      "marca": "Xion",
+      "capacidade": "9.000 BTUs",
+      "tipo": "Convencional",
+      "preco": 1900.0,
+      "ativo": true
     }
   },
   "regras": {
