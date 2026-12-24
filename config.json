@@ -206,16 +206,6 @@
     }
   },
   "equipamentos": {
-    "eq_1791079198": {
-      "ativo": false,
-      "marca": "Luxor",
-      "capacidade": "12.000 BTUs",
-      "tipo": "Inverter",
-      "preco": 2250.0,
-      "material_metro": "",
-      "permitir_metragem_cliente": true,
-      "id": "eq_1791079198"
-    },
     "c6be7d1f8c8a": {
       "id": "c6be7d1f8c8a",
       "marca": "Hisense",
