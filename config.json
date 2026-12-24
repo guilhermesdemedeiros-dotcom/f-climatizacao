@@ -206,14 +206,6 @@
     }
   },
   "equipamentos": {
-    "2a2aa3df381b": {
-      "id": "2a2aa3df381b",
-      "marca": "Tcl",
-      "capacidade": "12.000 BTUs",
-      "tipo": "Inverter",
-      "preco": 2500.0,
-      "ativo": false
-    },
     "53b49314b9c2": {
       "id": "53b49314b9c2",
       "marca": "Tcl",
