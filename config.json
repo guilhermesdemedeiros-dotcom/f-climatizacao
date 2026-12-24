@@ -206,14 +206,6 @@
     }
   },
   "equipamentos": {
-    "2acb0310d683": {
-      "id": "2acb0310d683",
-      "marca": "Midea",
-      "capacidade": "12.000 BTUs",
-      "tipo": "Inverter",
-      "preco": 2652.0,
-      "ativo": true
-    },
     "432faff5aabb": {
       "id": "432faff5aabb",
       "marca": "Midea",
