@@ -206,14 +206,6 @@
     }
   },
   "equipamentos": {
-    "432faff5aabb": {
-      "id": "432faff5aabb",
-      "marca": "Midea",
-      "capacidade": "12.000 BTUs",
-      "tipo": "Convencional",
-      "preco": 2262.0,
-      "ativo": true
-    },
     "f29d41547f11": {
       "id": "f29d41547f11",
       "marca": "Climax",
