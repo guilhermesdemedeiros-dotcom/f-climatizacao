@@ -237,6 +237,14 @@
       "tipo": "Convencional",
       "preco": 2235.0,
       "ativo": true
+    },
+    "b6d6545fdbe7": {
+      "id": "b6d6545fdbe7",
+      "marca": "Luxor",
+      "capacidade": "9.000 BTUs",
+      "tipo": "Convencional",
+      "preco": 1900.0,
+      "ativo": true
     }
   },
   "regras": {
