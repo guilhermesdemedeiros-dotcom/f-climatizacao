@@ -206,14 +206,6 @@
     }
   },
   "equipamentos": {
-    "76314611565e": {
-      "id": "76314611565e",
-      "marca": "Xion",
-      "capacidade": "9.000 BTUs",
-      "tipo": "Convencional",
-      "preco": 1850.0,
-      "ativo": true
-    },
     "9ce05ed987bd": {
       "id": "9ce05ed987bd",
       "marca": "Midea",
