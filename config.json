@@ -293,6 +293,14 @@
       "tipo": "Convencional",
       "preco": 2150.0,
       "ativo": true
+    },
+    "34d3cb3b832b": {
+      "id": "34d3cb3b832b",
+      "marca": "Aiwa com wifi",
+      "capacidade": "12.000 BTUs",
+      "tipo": "Inverter",
+      "preco": 2150.0,
+      "ativo": true
     }
   },
   "regras": {
