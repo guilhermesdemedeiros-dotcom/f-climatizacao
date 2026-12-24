@@ -236,7 +236,7 @@
       "capacidade": "12.000 BTUs",
       "tipo": "Convencional",
       "preco": 2262.0,
-      "ativo": false
+      "ativo": true
     },
     "f29d41547f11": {
       "id": "f29d41547f11",
