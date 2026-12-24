@@ -285,6 +285,14 @@
       "tipo": "Convencional",
       "preco": 2280.0,
       "ativo": true
+    },
+    "d2275cc009d3": {
+      "id": "d2275cc009d3",
+      "marca": "Aiwa",
+      "capacidade": "12.000 BTUs",
+      "tipo": "Convencional",
+      "preco": 2150.0,
+      "ativo": true
     }
   },
   "regras": {
