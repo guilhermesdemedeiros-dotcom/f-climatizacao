@@ -309,6 +309,14 @@
       "tipo": "Inverter",
       "preco": 2150.0,
       "ativo": true
+    },
+    "d5be864b1171": {
+      "id": "d5be864b1171",
+      "marca": "Super Split",
+      "capacidade": "12.000 BTUs",
+      "tipo": "Convencional",
+      "preco": 2150.0,
+      "ativo": true
     }
   },
   "regras": {
