@@ -261,6 +261,14 @@
       "tipo": "Inverter",
       "preco": 2400.0,
       "ativo": true
+    },
+    "74130d82305d": {
+      "id": "74130d82305d",
+      "marca": "Luxor",
+      "capacidade": "12.000 BTUs",
+      "tipo": "Inverter",
+      "preco": 2150.0,
+      "ativo": true
     }
   },
   "regras": {
